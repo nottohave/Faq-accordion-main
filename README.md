@@ -52,51 +52,61 @@ Users should be able to:
 
 ### What I learned
 
-Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
 
 To see how you can add code snippets, see below:
 
 ```html
-<h1>Some HTML code I'm proud of</h1>
+<!-- Make a question and a button, then add the answer p in a section into the page then repeat it as many
+questions are needed. 
+  Focus user can use keyboard to focus on each question and press enter to show the answers.
+-->
+    <h3 class="question">
+      <div class="question-content">
+        What is Frontend Mentor, and how will it help me?
+      </div>
+      <button class="accordion-button" aria-haspopup="true" aria-expanded="false">
+        <!-- <img src="./assets/images/icon-minus.svg" class="imgAnswer"> -->
+      </button>
+    </h3>
 ```
 ```css
-.proud-of-this-css {
-  color: papayawhip;
-}
+/* This section of css help me to put two images on the background of the body
+no-repeat to display one background. 
+  A background image for mobile and a same but bigger background applied to tablet mode.
+ */
+    body {
+        background-color: var(--purple-100);
+        background-image: url('./assets/images/background-pattern-mobile.svg');
+        background-repeat: no-repeat;
+        background-position: top center;
+
 ```
 ```js
-const proudOfThisFunc = () => {
-  console.log('🎉')
-}
+// This for each loop pass two parameters, I use this loop to add event listener to button
+// Then validating when each button is pressed, Show / hide the answer section
+// User can navigate to independent questions 
+h3.forEach((question, number) => {
+    answers[number].style.display = "none"
+      question.addEventListener("click", () => {
+
 ```
 
 If you want more help with writing markdown, we'd recommend checking out [The Markdown Guide](https://www.markdownguide.org/) to learn more.
 
-**Note: Delete this note and the content within this section and replace with your own learnings.**
 
 ### Continued development
 
-Use this section to outline areas that you want to continue focusing on in future projects. These could be concepts you're still not completely comfortable with or techniques you found useful that you want to refine and perfect.
-
-**Note: Delete this note and the content within this section and replace with your own plans for continued development.**
+- Any suggestion for continue development? Let me know.
 
 ### Useful resources
 
-- [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
-- [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
+- [MDN](https://developer.mozilla.org/en-US/) - Used this for background image and background properties. Test and run two backgrounds on their tester then use it on the project.
 
-**Note: Delete this note and replace the list above with resources that helped you during the challenge. These could come in handy for anyone viewing your solution or for yourself when you look back on this project in the future.**
 
 ## Author
 
-- Website - [Add your name here](https://www.your-site.com)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- Twitter - [@yourusername](https://www.twitter.com/yourusername)
-
-**Note: Delete this note and add/remove/edit lines above based on what links you'd like to share.**
+- Frontend Mentor - [@nottohave](https://www.frontendmentor.io/profile/nottohave)
 
 ## Acknowledgments
 
-This is where you can give a hat tip to anyone who helped you out on this project. Perhaps you worked in a team or got some inspiration from someone else's solution. This is the perfect place to give them some credit.
-
-**Note: Delete this note and edit this section's content as necessary. If you completed this challenge by yourself, feel free to delete this section entirely.**
+Thank you Frontend mentor and the internet for this section.
