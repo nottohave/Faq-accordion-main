@@ -38,8 +38,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Solution Page](https://your-solution-url.com)
-- Live Site URL: [Live Site Page](https://your-live-site-url.com)
+- Solution URL: [Solution Page](https://github.com/nottohave/Faq-accordion-main)
+- Live Site URL: [Live Site Page](https://nottohave.github.io/Faq-accordion-main/)
 
 ## My process
 
