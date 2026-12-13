@@ -1,9 +1,8 @@
 const expandBtn = document.querySelectorAll(".accordion-button");
 const answers = document.querySelectorAll(".answer");
-const h3 = document.querySelectorAll(".question");
-const imgAnswer = document.querySelectorAll(".imgAnswer")
+const question = document.querySelectorAll(".question");
 
-h3.forEach((question, number) => {
+question.forEach((question, number) => {
     answers[number].style.display = "none"
       question.addEventListener("click", () => {
         if (answers[number].style.display === "flex") {
