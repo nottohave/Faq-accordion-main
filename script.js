@@ -8,9 +8,12 @@ question.forEach((question, number) => {
         if (answers[number].style.display === "flex") {
             answers[number].style.display = "none";
             expandBtn[number].classList.remove("active");
+            expandBtn.setAttribute("aria-expanded", false)
+            // console.log(expandBtn.aria)
         } else {
             answers[number].style.display = "flex";
             expandBtn[number].classList.add("active");
+            expandBtn.setAttribute("aria-expanded", true)
 
         }
       })
